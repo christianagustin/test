@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Emmanuelle Agustin - CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #ffffff;
+            color: #1e293b;
+            line-height: 1.6;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm 15mm;
+            font-size: 11pt;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+        }
+
+        .header {
+            border-bottom: 3px solid #06b6d4;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .name {
+            font-size: 28pt;
+            font-weight: 700;
+            color: #0a0e27;
+            margin-bottom: 0.25rem;
+        }
+
+        .title {
+            font-size: 14pt;
+            color: #06b6d4;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 10pt;
+            color: #64748b;
+        }
+
+        .contact span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 16pt;
+            color: #0a0e27;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 20px;
+            background: #06b6d4;
+            border-radius: 2px;
+        }
+
+        .experience-item, .project-item {
+            margin-bottom: 1.5rem;
+            page-break-inside: avoid;
+        }
+
+        .job-title {
+            font-weight: 600;
+            font-size: 12pt;
+            color: #0a0e27;
+        }
+
+        .company {
+            color: #06b6d4;
+            font-weight: 500;
+            margin: 0.25rem 0;
+        }
+
+        .date {
+            color: #64748b;
+            font-size: 10pt;
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .skill-category {
+            margin-bottom: 1rem;
+        }
+
+        .skill-category h4 {
+            font-weight: 600;
+            color: #0a0e27;
+            margin-bottom: 0.5rem;
+            font-size: 11pt;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #f1f5f9;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-size: 10pt;
+            border: 1px solid #e2e8f0;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .project-item h4 {
+            font-weight: 600;
+            color: #0a0e27;
+            margin-bottom: 0.25rem;
+        }
+
+        .project-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .project-tool {
+            background: #f1f5f9;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 9pt;
+            font-family: monospace;
+            color: #475569;
+        }
+
+        .stats {
+            display: flex;
+            gap: 2rem;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid #06b6d4;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 18pt;
+            font-weight: 700;
+            color: #06b6d4;
+            font-family: 'Space Grotesk', sans-serif;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 9pt;
+            color: #64748b;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 9pt;
+            color: #64748b;
+            text-align: center;
+        }
+
+        @media screen {
+            body {
+                box-shadow: 0 0 20px rgba(0,0,0,0.1);
+                margin: 2rem auto;
+            }
+            .no-print {
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #06b6d4;
+                color: white;
+                padding: 0.75rem 1.5rem;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                cursor: pointer;
+                border: none;
+                font-size: 1rem;
+            }
+            .no-print:hover {
+                background: #0891b2;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="no-print" onclick="window.print()">🖨️ Save as PDF</button>
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="name">Christian Emmanuelle Agustin</h1>
+        <div class="title">AI Automation Specialist & Workflow Architect</div>
+        <div class="contact">
+            <span>📍 Philippines · Remote</span>
+            <span>✉️ emmanbizz@gmail.com</span>
+            <span>📱 +63 928 621 3263</span>
+        </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p>Growth Marketing and Automation Specialist with 5+ years building revenue systems across Southeast Asia (Singapore, Hong Kong, Taiwan, Malaysia, Philippines). Unique background combining filmmaking, graphic design, and IT enables creation of automation systems that are not just functional but strategically aligned with business outcomes. Expert in n8n, OpenAI API, Salesforce, and multi-agent AI pipelines. Proven track record delivering 7.4× ROI and eliminating manual processes across sales, marketing, and operations.</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <div class="stat">
+            <span class="stat-value">24+</span>
+            <span class="stat-label">Workflows Built</span>
+        </div>
+        <div class="stat">
+            <span class="stat-value">7.4×</span>
+            <span class="stat-label">Avg ROI Delivered</span>
+        </div>
+        <div class="stat">
+            <span class="stat-value">5+</span>
+            <span class="stat-label">Markets Served</span>
+        </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+        <h2 class="section-title">Professional Experience</h2>
+        
+        <div class="experience-item">
+            <div class="job-title">Digital Marketing Specialist — Merchant Growth</div>
+            <div class="company">Regional Marketplace, Singapore & Hong Kong</div>
+            <div class="date">2023 – Present · Full-time</div>
+            <ul>
+                <li>Planned, launched, and optimized Facebook/Meta campaigns across SG and HK — achieving 7.4× ROI in Hong Kong and 5.4× ROI in Singapore with average order values of ~$8,000 (SG) in 2024.</li>
+                <li>Built the full AI automation infrastructure — 24+ workflows across Sales, Operations, Marketing, and Content using n8n, OpenAI, and Salesforce.</li>
+                <li>Owned the merchant education website — SEO/AEO optimization, content strategy, and merchant playbooks.</li>
+                <li>Contributed to early Agentic AI initiatives — defined training data, qualification logic, and early success metrics.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">Marketing Manager</div>
+            <div class="company">Local Ecommerce Brand, Philippines</div>
+            <div class="date">July – December 2025 · Freelance</div>
+            <ul>
+                <li>Led all marketing — Meta, TikTok, content, PR, and email — managing a team of 4.</li>
+                <li>Managed campaigns generating PHP 50k–70k revenue per campaign.</li>
+                <li>Scaled brand to ~PHP 2M in monthly sales, sustained for four consecutive months.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">Facebook Ads Strategist / Media Buyer</div>
+            <div class="company">Multiple Clients, Philippines</div>
+            <div class="date">2021 – Present · Freelance</div>
+            <ul>
+                <li><strong>Ecommerce (Bedsheet Brand):</strong> average 5.5× ROAS. Scaled from PHP 100k to PHP 1M+ monthly revenue within 1.5 months.</li>
+                <li><strong>Coaching Business:</strong> generated PHP 412,734 in revenue from PHP 3,214 ad spend — a 128× return.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">Digital Marketing Officer</div>
+            <div class="company">Tech / Computer Repair & Retail, Philippines</div>
+            <div class="date">2021 – 2022 · Full-time</div>
+            <ul>
+                <li>Executed SEO strategy leading to #1 Google ranking for key brand terms.</li>
+                <li>Managed Google Maps SEO, content creation, and all digital and print marketing.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Key Projects -->
+    <div class="section">
+        <h2 class="section-title">Key Projects</h2>
+        <div class="projects-grid">
+            <div class="project-item">
+                <h4>P-001 · FB Ads Intelligence System</h4>
+                <div class="project-tools">
+                    <span class="project-tool">n8n</span>
+                    <span class="project-tool">Meta Graph API</span>
+                    <span class="project-tool">OpenAI</span>
+                    <span class="project-tool">Google Sheets</span>
+                </div>
+                <p>Automated Facebook Ads reporting across SG & HK markets. 6-workflow system pulls data via Meta Graph API, processes through OpenAI agent, and generates AI-written performance narratives. Eliminated manual reporting; marketing team receives insights on fixed schedule.</p>
+            </div>
+
+            <div class="project-item">
+                <h4>P-002 · WhatsApp Conversational AI</h4>
+                <div class="project-tools">
+                    <span class="project-tool">n8n</span>
+                    <span class="project-tool">WhatsApp Business API</span>
+                    <span class="project-tool">LangChain ×3</span>
+                    <span class="project-tool">OpenAI</span>
+                </div>
+                <p>3-agent WhatsApp system that qualifies, nurtures, and hands off leads without human intervention. Lead Qualifier routes conversations; "Caro" Sales Assistant runs 5 qualifying questions conversationally; FAQ Agent handles objections. Sales reps only engage pre-qualified, warm leads.</p>
+            </div>
+
+            <div class="project-item">
+                <h4>P-003 · Multi-Agent Lead Research</h4>
+                <div class="project-tools">
+                    <span class="project-tool">n8n</span>
+                    <span class="project-tool">OpenAI</span>
+                    <span class="project-tool">Tavily</span>
+                    <span class="project-tool">Salesforce</span>
+                </div>
+                <p>7-agent pipeline that researches leads from keyword input to Salesforce-ready profile in under 2 minutes (vs. 20-30 min manual). Agents handle search strategy, web scraping, social analysis, company research, competitive analysis, QA scoring, and summarization.</p>
+            </div>
+
+            <div class="project-item">
+                <h4>P-004 · Expert Tips Article Creator</h4>
+                <div class="project-tools">
+                    <span class="project-tool">n8n</span>
+                    <span class="project-tool">OpenAI</span>
+                    <span class="project-tool">Firecrawl</span>
+                    <span class="project-tool">LangChain ×8</span>
+                </div>
+                <p>63-node agentic content pipeline producing SEO articles in English (SG) and colloquial Cantonese (HK) simultaneously. Merchant Research + Current Events agents feed Writer Agent; QA Agent scores on 4 criteria; auto-revision loop ensures quality. Most articles pass on first attempt.</p>
+            </div>
+
+            <div class="project-item">
+                <h4>P-005 · PMP Automation + Internal Ops</h4>
+                <div class="project-tools">
+                    <span class="project-tool">n8n</span>
+                    <span class="project-tool">Google Sheets</span>
+                    <span class="project-tool">Slack API</span>
+                    <span class="project-tool">JavaScript</span>
+                </div>
+                <p>48-node workflow automating monthly AM performance evaluation across 3 markets. Reduced 2-day, 4-person process to single Slack approval click. Additional workflows handle invoice forwarding, coin balance reminders, Salesforce lead uploads, and WA number lookups.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h4>Automation & AI</h4>
+                <div class="skill-list">
+                    <span class="skill-tag">n8n</span>
+                    <span class="skill-tag">OpenAI API</span>
+                    <span class="skill-tag">LangChain</span>
+                    <span class="skill-tag">Ollama</span>
+                    <span class="skill-tag">Prompt Engineering</span>
+                    <span class="skill-tag">Flowise</span>
+                    <span class="skill-tag">Zapier</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Data & CRM</h4>
+                <div class="skill-list">
+                    <span class="skill-tag">Salesforce</span>
+                    <span class="skill-tag">BigQuery</span>
+                    <span class="skill-tag">Google Sheets</span>
+                    <span class="skill-tag">Klaviyo</span>
+                    <span class="skill-tag">Looker</span>
+                    <span class="skill-tag">Jira</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Marketing & APIs</h4>
+                <div class="skill-list">
+                    <span class="skill-tag">Meta Graph API</span>
+                    <span class="skill-tag">WhatsApp Business API</span>
+                    <span class="skill-tag">TikTok Ads</span>
+                    <span class="skill-tag">Google Analytics</span>
+                    <span class="skill-tag">Slack API</span>
+                    <span class="skill-tag">Gmail API</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Scraping & Tools</h4>
+                <div class="skill-list">
+                    <span class="skill-tag">Firecrawl</span>
+                    <span class="skill-tag">Tavily</span>
+                    <span class="skill-tag">Jina AI</span>
+                    <span class="skill-tag">Google Maps API</span>
+                    <span class="skill-tag">Structured Output</span>
+                    <span class="skill-tag">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="experience-item">
+            <div class="job-title">BS Information Technology, Major in Web Development</div>
+            <div class="company">Nueva Ecija University of Science and Technology</div>
+            <div class="date">Graduated</div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-note">
+        References and portfolio available at https://christianagustin.github.io/cea-portfolio/index.html · Updated May 2026
+    </div>
+
+</body>
+</html>
